@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Únete al equipo · Homely</title>
+  <meta name="description" content="Regístrate como técnico verificado de Homely en San Miguel: clientes constantes, pago asegurado, factura electrónica y capacitaciones. Primer mes de Homely Pro gratis.">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('homely:theme');
+        var dark = t === 'dark' || (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            crema: '#FFF8F4', durazno: '#FFF1E7', mantequilla: '#FFEFC7',
+            naranja: { light: '#F08A3E', DEFAULT: '#D9640B', dark: '#B84F07' },
+            cafe: { light: '#4A3B2A', DEFAULT: '#231A11', dark: '#1A130C', darker: '#140E08' },
+          },
+          fontFamily: { jakarta: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M6 26L32 5l26 21' fill='none' stroke='%23D9640B' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 34v22M44 34v22M20 45h24' fill='none' stroke='%23231A11' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+
+<body class="font-jakarta min-h-screen antialiased">
+  <!-- Sprite de iconos -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+    <defs>
+      <symbol id="logo-mark" viewBox="0 0 64 64" fill="none">
+        <path d="M6 26L32 5l26 21" stroke="#D9640B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M20 34v22M44 34v22M20 45h24" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+        <path d="M27 34v-3a5 5 0 0110 0v3" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.75l6 6 9-13.5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 18L18 6M6 6l12 12"/></symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24"><path d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><path d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></symbol>
+      <symbol id="i-doc" viewBox="0 0 24 24"><path d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24"><path d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24"><path d="M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M10.5 19.5L3 12m0 0l7.5-7.5M3 12h18"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v3.75m9 0a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/></symbol>
+      <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></symbol>
+      <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 11-11.31 0L12 2.69z"/></symbol>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"/></symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M11.42 15.17L17.25 21A2.652 2.652 0 0021 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 11-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 004.486-6.336l-3.276 3.277a3.004 3.004 0 01-2.25-2.25l3.276-3.276a4.5 4.5 0 00-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437l1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008z"/></symbol>
+      <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M9.813 15.904L9.375 21l-.246-4.494a.75.75 0 00-.452-.645l-3.996-1.77 3.996-1.77a.75.75 0 00.452-.645L9.375 3l.438 6.096a.75.75 0 00.408.582l5.14 2.57-5.14 2.57a.75.75 0 00-.408.582zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z"/></symbol>
+      <symbol id="i-paint" viewBox="0 0 24 24"><rect x="3.5" y="4" width="13" height="5" rx="1.5"/><path d="M16.5 6.5h1.75a1 1 0 011 1v3a1 1 0 01-1 1H12"/><path d="M12 11.5V14"/><rect x="10.75" y="14" width="2.5" height="5.5" rx="1.2"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 border-b border-cafe/10 bg-crema/85 backdrop-blur dark:border-white/10 dark:bg-[#171009]/85">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+      <a href="./index.html#unete" class="flex items-center gap-2 text-sm font-bold transition-colors hover:text-naranja"><svg class="icon h-5 w-5"><use href="#i-arrow-left"/></svg>Volver</a>
+      <a href="./index.html" class="flex items-center" aria-label="Homely">
+        <img src="assets/logo.png" alt="Homely" class="h-8 w-auto">
+      </a>
+      <button data-theme-toggle aria-label="Cambiar entre modo claro y oscuro" class="flex h-10 w-10 items-center justify-center rounded-xl border border-cafe/10 text-cafe/70 transition-colors hover:border-naranja hover:text-naranja dark:border-white/10 dark:text-crema/70">
+        <svg class="icon h-5 w-5 dark:hidden"><use href="#i-moon"/></svg>
+        <svg class="icon h-5 w-5 hidden dark:block"><use href="#i-sun"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+    <!-- Indicador de pasos -->
+    <ol class="mb-8 flex items-center gap-2 sm:gap-3">
+      <li class="step step-current" data-step="1"><span class="step-n"><span class="step-num">1</span><svg class="icon step-check h-3 w-3 hidden"><use href="#i-check"/></svg></span><span class="hidden sm:inline">Datos</span></li>
+      <li class="step-line"></li>
+      <li class="step" data-step="2"><span class="step-n"><span class="step-num">2</span><svg class="icon step-check h-3 w-3 hidden"><use href="#i-check"/></svg></span><span class="hidden sm:inline">Oficio</span></li>
+      <li class="step-line"></li>
+      <li class="step" data-step="3"><span class="step-n"><span class="step-num">3</span><svg class="icon step-check h-3 w-3 hidden"><use href="#i-check"/></svg></span><span class="hidden sm:inline">Verificación</span></li>
+    </ol>
+
+    <div id="reg-layout" class="grid gap-8 lg:grid-cols-[1fr_360px]">
+      <!-- ════════ FORMULARIO ════════ -->
+      <section aria-label="Formulario de registro de técnico">
+        <h1 class="text-2xl font-extrabold tracking-tight sm:text-3xl">Únete al equipo de técnicos verificados</h1>
+        <p class="mt-1.5 text-sm text-muted">Regístrate en menos de 3 minutos. El piloto 2027 opera en San Miguel.</p>
+
+        <p class="mt-5 flex items-start gap-2.5 rounded-2xl border border-naranja/30 bg-naranja/10 px-4 py-3 text-xs font-semibold leading-relaxed text-accent">
+          <svg class="icon mt-0.5 h-4 w-4 flex-none"><use href="#i-alert"/></svg>
+          Demostración académica: la información no se envía a ningún servidor.
+        </p>
+
+        <form id="tech-form" class="mt-6 scroll-mt-24" novalidate>
+          <!-- PASO 1: Datos personales -->
+          <div data-step-panel="1" class="card p-6 sm:p-7">
+            <h2 class="text-sm font-extrabold uppercase tracking-wider text-muted">Paso 1 · Tus datos</h2>
+            <div class="mt-5 grid gap-5 sm:grid-cols-2">
+              <div class="sm:col-span-2">
+                <label for="reg-nombre" class="mb-1.5 block text-xs font-bold">Nombre completo</label>
+                <input id="reg-nombre" class="field" autocomplete="name" placeholder="Ej. Miguel Ángel Interiano" aria-describedby="err-nombre">
+                <p class="error-msg" id="err-nombre" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="reg-telefono" class="mb-1.5 block text-xs font-bold">Celular (WhatsApp)</label>
+                <input id="reg-telefono" class="field" type="tel" inputmode="numeric" autocomplete="tel" placeholder="7XXX XXXX" maxlength="9" aria-describedby="err-telefono">
+                <p class="error-msg" id="err-telefono" aria-live="polite"></p>
+              </div>
+              <div>
+                <label for="reg-edad" class="mb-1.5 block text-xs font-bold">Edad</label>
+                <input id="reg-edad" class="field" inputmode="numeric" placeholder="Ej. 41" maxlength="2" aria-describedby="err-edad">
+                <p class="error-msg" id="err-edad" aria-live="polite"></p>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="reg-colonia" class="mb-1.5 block text-xs font-bold">Colonia o barrio</label>
+                <input id="reg-colonia" class="field" placeholder="Ej. Barrio Concepción, San Miguel" aria-describedby="err-colonia">
+                <p class="error-msg" id="err-colonia" aria-live="polite"></p>
+              </div>
+            </div>
+            <p class="mt-5 flex items-start gap-2 text-xs leading-relaxed text-muted">
+              <svg class="icon mt-0.5 h-3.5 w-3.5 flex-none text-accent"><use href="#i-lock"/></svg>
+              Tus datos solo se usan para coordinar la verificación. Nunca los compartimos con terceros.
+            </p>
+          </div>
+
+          <!-- PASO 2: Oficio y experiencia -->
+          <div data-step-panel="2" class="card hidden p-6 sm:p-7">
+            <h2 class="text-sm font-extrabold uppercase tracking-wider text-muted">Paso 2 · Tu oficio</h2>
+
+            <p class="mt-5 mb-2 text-xs font-bold">Oficio principal</p>
+            <div id="oficio-group" class="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+              <label class="option-card" data-select="plomeria"><input type="radio" name="oficio" value="plomeria" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-droplet"/></svg><span class="text-xs font-bold">Plomería</span></label>
+              <label class="option-card" data-select="electricidad"><input type="radio" name="oficio" value="electricidad" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-bolt"/></svg><span class="text-xs font-bold">Electricidad</span></label>
+              <label class="option-card" data-select="albanileria"><input type="radio" name="oficio" value="albanileria" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-cube"/></svg><span class="text-xs font-bold">Albañilería</span></label>
+              <label class="option-card" data-select="carpinteria"><input type="radio" name="oficio" value="carpinteria" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-wrench"/></svg><span class="text-xs font-bold">Carpintería</span></label>
+              <label class="option-card" data-select="pintura"><input type="radio" name="oficio" value="pintura" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-paint"/></svg><span class="text-xs font-bold">Pintura</span></label>
+              <label class="option-card" data-select="otro"><input type="radio" name="oficio" value="otro" class="sr-only"><svg class="icon h-6 w-6"><use href="#i-sparkles"/></svg><span class="text-xs font-bold">Otro</span></label>
+            </div>
+            <p class="error-msg" id="err-oficio" aria-live="polite"></p>
+            <p class="mt-1.5 text-[11px] leading-relaxed text-muted">El piloto prioriza plomería, electricidad y albañilería; los demás oficios ingresan a lista de espera.</p>
+
+            <div id="otro-oficio-wrap" class="mt-4 hidden">
+              <label for="reg-otro" class="mb-1.5 block text-xs font-bold">¿Cuál es tu oficio?</label>
+              <input id="reg-otro" class="field" placeholder="Ej. soldadura, refrigeración, cerrajería…" aria-describedby="err-otro">
+              <p class="error-msg" id="err-otro" aria-live="polite"></p>
+            </div>
+
+            <div class="mt-6 grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="reg-experiencia" class="mb-1.5 block text-xs font-bold">Años de experiencia</label>
+                <input id="reg-experiencia" class="field" inputmode="numeric" placeholder="Ej. 15" maxlength="2" aria-describedby="err-experiencia">
+                <p class="error-msg" id="err-experiencia" aria-live="polite"></p>
+              </div>
+              <div>
+                <p class="mb-1.5 text-xs font-bold">¿Tienes herramientas propias?</p>
+                <div id="herramientas-group" class="grid grid-cols-2 gap-2.5">
+                  <label class="option-card option-card-inline" data-select="si"><input type="radio" name="herramientas" value="si" class="sr-only"><svg class="icon h-5 w-5"><use href="#i-check"/></svg><span class="text-xs font-bold">Sí, equipo completo</span></label>
+                  <label class="option-card option-card-inline" data-select="no"><input type="radio" name="herramientas" value="no" class="sr-only"><svg class="icon h-5 w-5"><use href="#i-x"/></svg><span class="text-xs font-bold">Aún no</span></label>
+                </div>
+                <p class="error-msg" id="err-herramientas" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <p class="text-xs font-bold">Disponibilidad <span class="font-semibold text-muted">(opcional)</span></p>
+              <div id="disponibilidad-group" class="mt-2 flex flex-wrap gap-2">
+                <label class="chip" data-select="dias"><input type="checkbox" name="disponibilidad" value="dias" class="sr-only">Días (L–V)</label>
+                <label class="chip" data-select="tardes"><input type="checkbox" name="disponibilidad" value="tardes" class="sr-only">Tardes (L–V)</label>
+                <label class="chip" data-select="sabados"><input type="checkbox" name="disponibilidad" value="sabados" class="sr-only">Sábados</label>
+                <label class="chip" data-select="domingos"><input type="checkbox" name="disponibilidad" value="domingos" class="sr-only">Domingos</label>
+                <label class="chip" data-select="full"><input type="checkbox" name="disponibilidad" value="full" class="sr-only">Tiempo completo</label>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <label for="reg-descripcion" class="mb-1.5 block text-xs font-bold">Cuéntanos tu experiencia <span class="font-semibold text-muted">(opcional)</span></label>
+              <textarea id="reg-descripcion" class="field" placeholder="Ej. 15 años en plomería residencial: fugas, instalación de calentadores, bombas de agua…"></textarea>
+            </div>
+          </div>
+
+          <!-- PASO 3: Verificación -->
+          <div data-step-panel="3" class="card hidden p-6 sm:p-7">
+            <h2 class="text-sm font-extrabold uppercase tracking-wider text-muted">Paso 3 · Verificación</h2>
+
+            <div class="mt-5 rounded-2xl bg-durazno/60 p-5 dark:bg-white/5">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-muted">Resumen de tu solicitud</p>
+              <dl class="mt-3 grid gap-3 text-sm sm:grid-cols-2">
+                <div><dt class="text-xs text-muted">Nombre</dt><dd id="sum-nombre" class="font-bold">—</dd></div>
+                <div><dt class="text-xs text-muted">Celular</dt><dd id="sum-telefono" class="font-bold">—</dd></div>
+                <div><dt class="text-xs text-muted">Zona</dt><dd id="sum-zona" class="font-bold">—</dd></div>
+                <div><dt class="text-xs text-muted">Oficio</dt><dd id="sum-oficio" class="font-bold">—</dd></div>
+                <div><dt class="text-xs text-muted">Experiencia</dt><dd id="sum-exp" class="font-bold">—</dd></div>
+                <div><dt class="text-xs text-muted">Herramientas</dt><dd id="sum-herr" class="font-bold">—</dd></div>
+                <div class="sm:col-span-2"><dt class="text-xs text-muted">Disponibilidad</dt><dd id="sum-disp" class="font-bold">—</dd></div>
+              </dl>
+            </div>
+
+            <p class="mt-6 mb-2 text-xs font-bold">Requisitos de verificación <span class="font-semibold text-muted">(los 4 son obligatorios)</span></p>
+            <div id="docs-group" class="grid gap-2.5">
+              <label class="check-card" data-select="dui">
+                <input type="checkbox" name="docs" value="dui" class="sr-only">
+                <span class="check-box"><svg class="icon h-3 w-3"><use href="#i-check"/></svg></span>
+                <div><p class="text-sm font-bold">Tengo mi DUI vigente</p><p class="text-xs leading-relaxed text-muted">Documento de identidad personal vigente.</p></div>
+              </label>
+              <label class="check-card" data-select="nit">
+                <input type="checkbox" name="docs" value="nit" class="sr-only">
+                <span class="check-box"><svg class="icon h-3 w-3"><use href="#i-check"/></svg></span>
+                <div><p class="text-sm font-bold">Tengo NIT (o lo voy a tramitar)</p><p class="text-xs leading-relaxed text-muted">Necesario para emitir tu factura electrónica.</p></div>
+              </label>
+              <label class="check-card" data-select="antecedentes">
+                <input type="checkbox" name="docs" value="antecedentes" class="sr-only">
+                <span class="check-box"><svg class="icon h-3 w-3"><use href="#i-check"/></svg></span>
+                <div><p class="text-sm font-bold">Acepto gestionar mis constancias de antecedentes</p><p class="text-xs leading-relaxed text-muted">Penales y policiales: el costo (~$6.50) lo cubre Homely durante el piloto.</p></div>
+              </label>
+              <label class="check-card" data-select="referencias">
+                <input type="checkbox" name="docs" value="referencias" class="sr-only">
+                <span class="check-box"><svg class="icon h-3 w-3"><use href="#i-check"/></svg></span>
+                <div><p class="text-sm font-bold">Puedo dar referencias de trabajos anteriores</p><p class="text-xs leading-relaxed text-muted">Mínimo dos clientes o empleadores que confirmen tu trabajo.</p></div>
+              </label>
+            </div>
+            <p class="error-msg" id="err-docs" aria-live="polite"></p>
+
+            <div class="mt-5 flex items-start gap-3 rounded-2xl border border-cafe/10 p-4 dark:border-white/10">
+              <svg class="icon mt-0.5 h-5 w-5 flex-none text-accent"><use href="#i-shield"/></svg>
+              <p class="text-xs leading-relaxed text-muted"><strong>Verificación → sello, no archivo:</strong> tus documentos se revisan y se te devuelven el mismo día; solo queda registrado que pasaste el protocolo.</p>
+            </div>
+
+            <div class="mt-5 rounded-2xl bg-naranja/10 p-4 dark:bg-[#D9640B]/15">
+              <p class="text-xs font-bold leading-relaxed text-accent">Al enviar aceptas ser contactado por WhatsApp y conocer las condiciones de Homely Pro: primer mes gratis y luego $10/mes con comisión transparente del 15–20% por servicio completado.</p>
+            </div>
+          </div>
+
+          <!-- Navegación del wizard -->
+          <div class="mt-6 flex items-center justify-between gap-3">
+            <button type="button" id="btn-prev" class="btn-outline invisible">
+              <svg class="icon h-4 w-4"><use href="#i-arrow-left"/></svg> Atrás
+            </button>
+            <button type="submit" id="btn-next" class="btn-primary">
+              <svg id="next-spinner" class="hidden h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-opacity=".25" stroke-width="4"/><path d="M22 12a10 10 0 00-10-10" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+              <span id="next-label">Continuar</span>
+              <svg class="icon h-4 w-4"><use href="#i-arrow"/></svg>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ════════ BENEFICIOS (panel fijo) ════════ -->
+      <aside class="h-fit space-y-4 lg:sticky lg:top-24">
+        <div class="card p-6">
+          <h2 class="text-xs font-extrabold uppercase tracking-wider text-muted">Lo que ganas con Homely Pro</h2>
+          <ul class="mt-4 space-y-3.5 text-sm leading-relaxed text-muted">
+            <li class="flex gap-3"><svg class="icon mt-0.5 h-4 w-4 flex-none text-emerald-600 dark:text-emerald-400"><use href="#i-check"/></svg><span><strong class="font-bold">Agenda ocupada:</strong> servicios confirmados y pagados, incluso en temporada baja.</span></li>
+            <li class="flex gap-3"><svg class="icon mt-0.5 h-4 w-4 flex-none text-emerald-600 dark:text-emerald-400"><use href="#i-check"/></svg><span><strong class="font-bold">Pago asegurado:</strong> sin regateos ni "la próxima semana te pago".</span></li>
+            <li class="flex gap-3"><svg class="icon mt-0.5 h-4 w-4 flex-none text-emerald-600 dark:text-emerald-400"><use href="#i-check"/></svg><span><strong class="font-bold">Factura electrónica:</strong> la credencial que te abre puertas con oficinas y negocios.</span></li>
+            <li class="flex gap-3"><svg class="icon mt-0.5 h-4 w-4 flex-none text-emerald-600 dark:text-emerald-400"><use href="#i-check"/></svg><span><strong class="font-bold">Insignia "Técnico Verificado":</strong> el sello que las familias ya confían.</span></li>
+            <li class="flex gap-3"><svg class="icon mt-0.5 h-4 w-4 flex-none text-emerald-600 dark:text-emerald-400"><use href="#i-check"/></svg><span><strong class="font-bold">Descuentos en materiales</strong> con ferreterías aliadas y capacitaciones (INSAFORP).</span></li>
+          </ul>
+          <div class="dashed-line mt-5"></div>
+          <div class="mt-4 rounded-2xl bg-naranja/10 p-4 text-center dark:bg-[#D9640B]/15">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-accent">Homely Pro</p>
+            <p class="mt-1 text-2xl font-extrabold">$10<span class="text-sm font-bold text-muted">/mes</span></p>
+            <p class="mt-1 text-xs font-bold text-accent">Primer mes gratis al aprobar tu verificación</p>
+            <p class="mt-2 text-xs leading-relaxed text-muted">Comisión transparente del 15–20%, solo por servicio completado. Sin cargos ocultos.</p>
+          </div>
+        </div>
+
+        <figure class="card p-6">
+          <blockquote class="text-sm font-medium italic leading-relaxed">"Si la comisión es justa, sí. Lo que necesito es que el teléfono suene seguido. Y si la plataforma me da factura y clientes que sí pagan, mejor."</blockquote>
+          <figcaption class="mt-3 flex items-center gap-3">
+            <span class="flex h-10 w-10 flex-none items-center justify-center rounded-full bg-mantequilla text-xs font-extrabold text-cafe">MI</span>
+            <div>
+              <p class="text-sm font-extrabold">Don Miguel Ángel I.</p>
+              <p class="text-xs text-muted">Plomero y electricista · Buyer Persona (oferta)</p>
+            </div>
+          </figcaption>
+        </figure>
+
+        <div class="card flex items-start gap-3 p-5">
+          <svg class="icon mt-0.5 h-5 w-5 flex-none text-accent"><use href="#i-lock"/></svg>
+          <p class="text-xs leading-relaxed text-muted"><strong>Tus datos están protegidos.</strong> Practicamos "verificación → sello, no archivo": los documentos se revisan y se devuelven, nunca se almacenan.</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- ════════ CONFIRMACIÓN (oculta hasta enviar) ════════ -->
+    <section id="reg-success" class="hidden mx-auto max-w-xl" aria-live="polite">
+      <div class="card p-8 text-center sm:p-10">
+        <div class="success-anim mx-auto mb-6 w-fit">
+          <svg viewBox="0 0 52 52" class="h-20 w-20"><circle class="check-circle" cx="26" cy="26" r="24" fill="none" stroke="#0F8A5F" stroke-width="2.5"/><path class="check-path" d="M15 27l7.5 7.5L38 20" fill="none" stroke="#0F8A5F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h2 class="text-2xl font-extrabold tracking-tight sm:text-3xl">¡Solicitud recibida!</h2>
+        <p class="mt-3 text-sm leading-relaxed text-muted">Gracias, <strong id="success-name" class="font-bold">—</strong>. Recibimos tu solicitud para unirte al equipo de técnicos verificados de Homely. Guarda tu folio para dar seguimiento.</p>
+        <div class="mt-7 rounded-2xl bg-durazno/60 p-5 text-left dark:bg-white/5">
+          <dl class="space-y-2.5 text-sm">
+            <div class="flex justify-between gap-3"><dt class="text-muted">Folio de solicitud</dt><dd id="reg-folio" class="font-extrabold">—</dd></div>
+            <div class="flex justify-between gap-3"><dt class="text-muted">Te contactaremos al</dt><dd id="success-phone" class="font-bold">—</dd></div>
+            <div class="flex justify-between gap-3"><dt class="text-muted">Oficio registrado</dt><dd id="success-oficio" class="font-bold">—</dd></div>
+          </dl>
+        </div>
+        <div class="mt-6 space-y-3 text-left">
+          <p class="flex items-start gap-3 text-sm leading-relaxed text-muted"><span class="flex h-9 w-9 flex-none items-center justify-center rounded-xl bg-naranja/10 text-accent"><svg class="icon h-[18px] w-[18px]"><use href="#i-chat"/></svg></span><span><strong class="font-bold">Próximas 48 horas:</strong> te escribimos por WhatsApp para coordinar tu verificación.</span></p>
+          <p class="flex items-start gap-3 text-sm leading-relaxed text-muted"><span class="flex h-9 w-9 flex-none items-center justify-center rounded-xl bg-naranja/10 text-accent"><svg class="icon h-[18px] w-[18px]"><use href="#i-doc"/></svg></span><span><strong class="font-bold">Máximo 5 días:</strong> presentas DUI, NIT, constancias y referencias; todo se revisa y se te devuelve.</span></p>
+          <p class="flex items-start gap-3 text-sm leading-relaxed text-muted"><span class="flex h-9 w-9 flex-none items-center justify-center rounded-xl bg-naranja/10 text-accent"><svg class="icon h-[18px] w-[18px]"><use href="#i-wrench"/></svg></span><span><strong class="font-bold">Kit de bienvenida:</strong> credencial y camiseta + tu primer mes de Homely Pro gratis.</span></p>
+        </div>
+        <div class="mt-7">
+          <a href="https://wguandique-2005.github.io/homely-pmv/" class="btn-primary w-full">
+            Ver PMV del proyecto
+            <svg class="icon h-4 w-4 rotate-180"><use href="#i-arrow-left"/></svg>
+          </a>
+          <div class="mt-3 flex flex-col justify-center gap-3 sm:flex-row">
+            <a href="./index.html" class="btn-outline">Volver al inicio</a>
+            <button type="button" id="btn-restart" class="btn-outline">Hacer otra demo</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-cafe/10 py-8 dark:border-white/10">
+    <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 text-xs text-muted sm:flex-row sm:px-6">
+      <p>© 2026 Homely · Tu hogar en manos seguras, a un precio justo.</p>
+      <p>Sitio demostrativo con fines académicos · UGB</p>
+    </div>
+  </footer>
+
+  <script src="./js/core.js"></script>
+  <script src="./js/registro.js"></script>
+</body>
+</html>

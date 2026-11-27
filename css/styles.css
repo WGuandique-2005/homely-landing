@@ -238,3 +238,53 @@ body {
   .reveal { opacity: 1; transform: none; transition: none; }
   .animate-float, .animate-float-slow, .route, .animate-ping { animation: none; }
 }
+/* =============================================================
+   REGISTRO DE TÉCNICOS (página registro-tecnico.html)
+   ============================================================= */
+
+/* Tarjetas de opción única (oficios, sí/no) */
+.option-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: .55rem;
+  border: 1.5px solid var(--line); border-radius: 1rem; padding: 1rem .5rem;
+  background: var(--surface); cursor: pointer; text-align: center;
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+.option-card:hover { border-color: var(--brand); }
+.option-card.selected { border-color: var(--brand); background: var(--brand-soft); box-shadow: 0 0 0 3px rgba(217, 100, 11, .14); }
+.option-card svg { color: var(--text-muted); transition: color .2s; }
+.option-card.selected svg { color: var(--brand); }
+
+/* Variante horizontal (Sí / No) */
+.option-card-inline { flex-direction: row; align-items: center; text-align: left; gap: .75rem; padding: .85rem 1rem; }
+
+/* Tarjetas de verificación con check (paso 3) */
+.check-card {
+  display: flex; gap: .9rem; border: 1.5px solid var(--line); border-radius: 1rem;
+  padding: 1rem; background: var(--surface); cursor: pointer;
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+.check-card:hover { border-color: var(--brand); }
+.check-card.selected { border-color: var(--brand); background: var(--brand-soft); box-shadow: 0 0 0 3px rgba(217, 100, 11, .14); }
+.check-box {
+  height: 1.35rem; width: 1.35rem; flex: none; margin-top: .1rem;
+  border-radius: .4rem; border: 2px solid var(--line);
+  display: grid; place-items: center; transition: all .2s;
+}
+.check-card.selected .check-box { background: var(--brand); border-color: var(--brand); }
+.check-box svg { opacity: 0; transform: scale(.4); transition: all .2s; color: #FFF8F4; }
+.dark .check-box svg { color: #1A130C; }
+.check-card.selected .check-box svg { opacity: 1; transform: scale(1); }
+
+/* Chips de disponibilidad */
+.chip {
+  display: inline-flex; align-items: center; gap: .4rem; border-radius: 9999px;
+  border: 1.5px solid var(--line); background: var(--surface);
+  padding: .5rem 1rem; font-size: .75rem; font-weight: 700; color: var(--text-muted);
+  cursor: pointer; transition: all .2s;
+}
+.chip:hover { border-color: var(--brand); color: var(--accent); }
+.chip.selected { background: var(--brand); border-color: var(--brand); color: #FFF8F4; }
+.dark .chip.selected { color: #1A130C; }
+
+/* Textarea reutiliza .field */
+textarea.field { resize: vertical; min-height: 5.5rem; }
